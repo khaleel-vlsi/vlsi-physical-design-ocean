@@ -346,11 +346,11 @@ const ModuleDetail = () => {
                           </div>
                         )}
                         <iframe
+                          key={`iframe-${moduleInfo.id}-${idx}`}
                           src={getIframeSrc(item.url)}
                           width="100%"
                           className={styles.moduleIframe}
                           title={`Module ${moduleInfo.id} content ${idx + 1}`}
-                          loading="lazy"
                           onLoad={() => setIsIframeLoading(false)}
                           allowFullScreen
                         />

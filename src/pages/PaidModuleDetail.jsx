@@ -494,7 +494,6 @@ const PaidModuleDetail = () => {
               src={getIframeSrc(moduleInfo.iframeLink)} 
               className={styles.iframe} 
               title={`Premium Module ${moduleInfo.id} Content`}
-              loading="lazy"
               onLoad={() => setIsIframeLoading(false)}
               allowFullScreen
             />

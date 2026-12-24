@@ -208,7 +208,7 @@ export default function ResumeEditor() {
             {resumeData.title}
           </h1>
         </div>
-        <ul className="rb2-nav-list">
+        <ul className="rb2-nav-list" tabIndex={0}>
           {SECTIONS.map(sec => (
             <li 
               key={sec.id}

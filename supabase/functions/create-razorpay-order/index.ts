@@ -22,8 +22,8 @@ const BASE_PLAN_DETAILS: Record<string, { price: number; currency: string; name:
   'PLAN_1999': { price: 1999, currency: 'INR', name: 'Legacy Diamond Plan (12 Months)' }
 };
 
-// Authoritative 35% OFF Diwali Offer Prices — INDIA (INR) PLANS ONLY
-// Window: 1 Nov 2026 11:00 AM IST -> 7 Nov 2026 12:30 PM IST
+// Authoritative 35% OFF Christmas & New Year Offer Prices — INDIA (INR) PLANS ONLY
+// Window: 24 Dec 2026 12:00 AM IST -> 3 Jan 2027 11:59:59 PM IST
 // Applies to new subscriptions AND extensions/upgrades by active subscribers.
 const DIWALI_OFFER_PRICES: Record<string, number> = {
   'PLAN_499': 324,
@@ -34,8 +34,8 @@ const DIWALI_OFFER_PRICES: Record<string, number> = {
   'PLAN_12M_INR': 1169,
 };
 
-const OFFER_START_MS = new Date("2026-11-01T11:00:00+05:30").getTime();
-const OFFER_END_MS = new Date("2026-11-07T12:30:00+05:30").getTime();
+const OFFER_START_MS = new Date("2026-12-24T00:00:00+05:30").getTime();
+const OFFER_END_MS = new Date("2027-01-03T23:59:59+05:30").getTime();
 
 serve(async (req) => {
   const origin = req.headers.get("origin") ?? "*";

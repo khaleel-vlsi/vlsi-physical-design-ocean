@@ -1,13 +1,12 @@
 /**
- * Centralized Diwali Offer Campaign Configuration (35% OFF)
+ * Centralized Christmas & New Year Offer Campaign Configuration (35% OFF)
  *
- * START: 1 November 2026 at 11:00 AM IST (2026-11-01T11:00:00+05:30)
- * END:   7 November 2026 at 12:30 PM IST (2026-11-07T12:30:00+05:30)
- * TOTAL DURATION: ~6 days 1.5 hours
+ * START: 24 December 2026 at 12:00 AM IST (2026-12-24T00:00:00+05:30)
+ * END:   3 January 2027 at 11:59:59 PM IST (2027-01-03T23:59:59+05:30)
  */
 
-export const DIWALI_OFFER_START_ISO = "2026-11-01T11:00:00+05:30";
-export const DIWALI_OFFER_END_ISO   = "2026-11-07T12:30:00+05:30";
+export const DIWALI_OFFER_START_ISO = "2026-12-24T00:00:00+05:30";
+export const DIWALI_OFFER_END_ISO   = "2027-01-03T23:59:59+05:30";
 
 export const DIWALI_OFFER_START_TIME = new Date(DIWALI_OFFER_START_ISO).getTime();
 export const DIWALI_OFFER_END_TIME   = new Date(DIWALI_OFFER_END_ISO).getTime();

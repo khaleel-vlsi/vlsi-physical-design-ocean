@@ -344,13 +344,13 @@ const Dashboard = () => {
                 marginBottom: '16px'
               }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-                  <span style={{ fontSize: '1.4rem' }}>{diwaliLive ? '🪔' : '⚡'}</span>
+                  <span style={{ fontSize: '1.4rem' }}>{diwaliLive ? '🎄' : '⚡'}</span>
                   <h2 style={{ color: '#ffd700', margin: 0, fontSize: '1.2rem', fontWeight: '800' }}>
-                    {diwaliLive ? 'DIWALI EXTENSION / UPGRADE OFFER (35% OFF)' : 'EXTEND / UPGRADE YOUR PLAN'}
+                    {diwaliLive ? 'CHRISTMAS & NEW YEAR EXTENSION / UPGRADE OFFER (35% OFF)' : 'EXTEND / UPGRADE YOUR PLAN'}
                   </h2>
                   {diwaliLive && (
                     <span style={{ background: '#ffd700', color: '#3b0a45', fontWeight: '900', padding: '2px 8px', borderRadius: '12px', fontSize: '0.75rem' }}>
-                      35% OFF LIVE · ENDS 7 NOV 12:30 PM IST
+                      35% OFF LIVE · ENDS 3 JAN 11:59 PM IST
                     </span>
                   )}
                 </div>
@@ -360,7 +360,7 @@ const Dashboard = () => {
               </div>
             ) : (
               <>
-                <h2>{diwaliLive ? '🪔 Choose Your Plan (35% OFF DIWALI OFFER)' : '🚀 Choose Your Plan'}</h2>
+                <h2>{diwaliLive ? '🎄 Choose Your Plan (35% OFF CHRISTMAS & NEW YEAR OFFER)' : '🚀 Choose Your Plan'}</h2>
                 <p className={styles.muted}>Select a subscription to unlock all paid modules instantly after payment.</p>
               </>
             )}

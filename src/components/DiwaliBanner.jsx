@@ -29,16 +29,16 @@ const DiwaliBanner = ({ hidden = false }) => {
   };
 
   return (
-    <div className={styles.bannerWrapper} role="region" aria-label="Diwali Offer">
+    <div className={styles.bannerWrapper} role="region" aria-label="Christmas and New Year Offer">
       <div className={styles.sparkles} aria-hidden="true">
         {Array.from({ length: 14 }).map((_, i) => <span key={i} className={styles.spark} />)}
       </div>
 
       <div className={styles.bannerContent}>
         <div className={styles.leftGroup}>
-          <span className={styles.diya} aria-hidden="true">🪔</span>
+          <span className={styles.diya} aria-hidden="true">🎄</span>
           <div className={styles.titleBlock}>
-            <span className={styles.title}>Happy Diwali Offer</span>
+            <span className={styles.title}>Christmas &amp; New Year Offer</span>
             <span className={styles.subtitle}>New plans &amp; extensions · India plans</span>
           </div>
           <span className={styles.discountBadge}>{isPreLaunch ? '35% OFF' : '35% OFF · LIVE'}</span>
@@ -46,7 +46,7 @@ const DiwaliBanner = ({ hidden = false }) => {
 
         <div className={styles.timerGroup}>
           <span className={styles.timerLabel}>
-            {isPreLaunch ? 'Starts in' : 'Ends 7 Nov, 12:30 PM IST'}
+            {isPreLaunch ? 'Starts in' : 'Ends 3 Jan, 11:59 PM IST'}
           </span>
           <div className={styles.timerBoxes}>
             {days > 0 && (<div className={styles.tBox}><b>{days}</b><small>Days</small></div>)}

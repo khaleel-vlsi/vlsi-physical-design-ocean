@@ -7,9 +7,14 @@ on:
         description: "Set to true to test without sending emails"
         required: true
         default: "true"
+  push:
+    branches: [ main ]
+    paths:
+      - ".github/workflows/send-offer-broadcast.yml"
 
 jobs:
   send-offer-broadcast:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[run-broadcast]')
     runs-on: ubuntu-latest
 
     steps:
@@ -26,7 +31,7 @@ jobs:
 
       - name: Run Offer Broadcast Script
         env:
-          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.dry_run || 'false' }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}

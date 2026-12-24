@@ -116,7 +116,7 @@ serve(async (req) => {
         notes: {
           plan: targetPlan,
           user_id: user.id,
-          offer_applied: offerApplied ? "DIWALI_35_OFF" : "NONE",
+          offer_applied: offerApplied ? "XMAS_NEWYEAR_35_OFF" : "NONE",
           charged_price: finalPrice
         }
       })

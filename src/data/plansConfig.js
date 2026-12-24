@@ -139,7 +139,7 @@ export const basePlansConfig = {
 
 /**
  * Returns dynamic plansConfig based on current offer state.
- * Diwali Offer (1 Nov 11:00 AM IST -> 7 Nov 12:30 PM IST), INDIA plans only:
+ * Christmas & New Year Offer (24 Dec 2026 12:00 AM IST -> 3 Jan 2027 11:59 PM IST), INDIA plans only:
  * - 1M  -> ₹324  (Struck-through original: ₹499)
  * - 2M  -> ₹519  (Struck-through original: ₹799)
  * - 3M  -> ₹649  (Struck-through original: ₹999)
@@ -158,8 +158,8 @@ export const getDynamicPlansConfig = (customNow) => {
         price: offerData.price,
         originalPrice: offerData.originalPrice,
         savings: offerData.savings,
-        badge: p.badge ? `🪔 ${p.badge}` : '🪔 DIWALI 35% OFF',
-        subBadge: '⏰ OFFER ENDS 7 NOV 12:30 PM IST',
+        badge: p.badge ? `🎄 ${p.badge}` : '🎄 XMAS & NEW YEAR 35% OFF',
+        subBadge: '⏰ OFFER ENDS 3 JAN 11:59 PM IST',
       };
     }
     return {
@@ -176,7 +176,7 @@ export const getDynamicPlansConfig = (customNow) => {
   return {
     India: {
       ...basePlansConfig.India,
-      title: isOfferActive ? "🪔 DIWALI OFFER — 35% OFF PLANS" : basePlansConfig.India.title,
+      title: isOfferActive ? "🎄 CHRISTMAS & NEW YEAR OFFER — 35% OFF PLANS" : basePlansConfig.India.title,
       plans: indiaPlans,
     },
     International: {

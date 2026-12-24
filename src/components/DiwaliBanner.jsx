@@ -3,8 +3,8 @@ import { getDiwaliTimeRemaining } from '../utils/diwaliOffer.js';
 import styles from './DiwaliBanner.module.css';
 
 /**
- * Diwali 35% OFF campaign banner (India plans only).
- * Auto-hides once the offer expires (7 Nov 2026, 12:30 PM IST).
+ * Christmas & New Year 35% OFF campaign banner (India plans only).
+ * Auto-hides once the offer expires (3 Jan 2027, 11:59 PM IST).
  */
 const DiwaliBanner = ({ hidden = false }) => {
   const [timerState, setTimerState] = useState(() => getDiwaliTimeRemaining());

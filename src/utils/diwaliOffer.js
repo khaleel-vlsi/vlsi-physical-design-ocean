@@ -25,7 +25,7 @@ export const formatCountdown = (totalSeconds) => {
 };
 
 /**
- * Checks if the Diwali Offer is currently active.
+ * Checks if the Christmas & New Year Offer is currently active.
  * @param {number} [customNow] Optional timestamp for testing
  * @returns {boolean}
  */
@@ -37,7 +37,7 @@ export const isDiwaliOfferActive = (customNow) => {
 /**
  * Calculates remaining time for 3 campaign states:
  * 1. BEFORE_OFFER: Countdown to START
- * 2. ACTIVE_OFFER: Countdown to END (7 Nov 12:30 PM IST)
+ * 2. ACTIVE_OFFER: Countdown to END (3 Jan 11:59 PM IST)
  * 3. EXPIRED: Offer finished
  *
  * @param {number} [customNow] Optional timestamp for testing
@@ -105,7 +105,7 @@ export const getDiwaliTimeRemaining = (customNow) => {
 };
 
 /**
- * 35% OFF Diwali Offer Price Mapping (India INR)
+ * 35% OFF Christmas & New Year Offer Price Mapping (India INR)
  * Base prices × 0.65, rounded to nearest ₹1
  *   499  × 0.65 = 324
  *   799  × 0.65 = 519
@@ -114,9 +114,9 @@ export const getDiwaliTimeRemaining = (customNow) => {
  *  1799  × 0.65 = 1169
  */
 export const INDIA_DIWALI_PRICES = {
-  PLAN_1M_INR:  { price: 324,  originalPrice: 499,  savings: '🎉 35% OFF • 🪔 DIWALI OFFER' },
-  PLAN_2M_INR:  { price: 519,  originalPrice: 799,  savings: '🎉 35% OFF • 🪔 DIWALI OFFER' },
-  PLAN_3M_INR:  { price: 649,  originalPrice: 999,  savings: '🎉 35% OFF • 🪔 DIWALI OFFER' },
-  PLAN_6M_INR:  { price: 974,  originalPrice: 1499, savings: '🎉 35% OFF • 🪔 DIWALI OFFER' },
-  PLAN_12M_INR: { price: 1169, originalPrice: 1799, savings: '🎉 35% OFF • 🪔 DIWALI OFFER' },
+  PLAN_1M_INR:  { price: 324,  originalPrice: 499,  savings: '🎉 35% OFF • 🎄 CHRISTMAS & NEW YEAR' },
+  PLAN_2M_INR:  { price: 519,  originalPrice: 799,  savings: '🎉 35% OFF • 🎄 CHRISTMAS & NEW YEAR' },
+  PLAN_3M_INR:  { price: 649,  originalPrice: 999,  savings: '🎉 35% OFF • 🎄 CHRISTMAS & NEW YEAR' },
+  PLAN_6M_INR:  { price: 974,  originalPrice: 1499, savings: '🎉 35% OFF • 🎄 CHRISTMAS & NEW YEAR' },
+  PLAN_12M_INR: { price: 1169, originalPrice: 1799, savings: '🎉 35% OFF • 🎄 CHRISTMAS & NEW YEAR' },
 };

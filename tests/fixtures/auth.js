@@ -19,16 +19,30 @@ export async function mockAuth(page) {
 
   // Mock the profile endpoint so hasPremiumAccess is true
   await page.route('**/rest/v1/profiles*', async route => {
+    const reqUrl = route.request().url();
+    if (reqUrl.includes('or=')) {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify([])
+      });
+      return;
+    }
+
+    const headers = route.request().headers();
+    const isSingle = headers['accept'] && headers['accept'].includes('application/vnd.pgrst.object+json');
+    const bodyObj = {
+      email: 'test@example.com',
+      full_name: 'Test experienced User',
+      course_active: true,
+      placement_active: true,
+      mock_remaining: 10
+    };
+
     await route.fulfill({
       status: 200,
       contentType: 'application/json',
-      body: JSON.stringify({
-        email: 'test@example.com',
-        full_name: 'Test experienced User',
-        course_active: true,
-        placement_active: true,
-        mock_remaining: 10
-      })
+      body: JSON.stringify(isSingle ? bodyObj : [bodyObj])
     });
   });
 

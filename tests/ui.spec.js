@@ -53,7 +53,7 @@ test.describe('UI & Accessibility Validation', () => {
     await page.goto('/resume/edit/test-ui-id');
     await expect(page.locator('.rb2-input').first()).toHaveValue(/Test.*User/);
 
-    expect(consoleErrors.length).toBe(0);
+    expect(consoleErrors).toEqual([]);
   });
 
 });

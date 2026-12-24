@@ -91,7 +91,7 @@ export async function syncAllUnsubscribedLeads(supabase) {
       return;
     }
 
-    if (!leads || leads.length === 0) {
+    if (!Array.isArray(leads) || leads.length === 0) {
       console.log('[HR Leads] No unsubscribed student leads found.');
       return;
     }

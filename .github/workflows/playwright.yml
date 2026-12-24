@@ -7,7 +7,9 @@ on:
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest
+    # Pinned to ubuntu-24.04 because @playwright/test 1.60.0 does not support ubuntu-26.04 (ubuntu-latest).
+    # Upgrade @playwright/test to >=1.61.0 before switching back to ubuntu-latest.
+    runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
